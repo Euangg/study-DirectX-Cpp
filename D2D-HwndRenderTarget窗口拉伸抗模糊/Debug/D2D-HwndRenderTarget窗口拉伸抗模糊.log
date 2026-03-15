@@ -1,0 +1,4 @@
+﻿  hwndRenderTarget窗口拉伸抗模糊.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D2D-HwndRenderTarget窗口拉伸抗模糊\hwndRenderTarget窗口拉伸抗模糊.cpp(69,98): warning C4244: “参数”: 从“LONG”转换到“FLOAT”，可能丢失数据
+C:\Users\you\source\repos\DirectXChengZhang\D2D-HwndRenderTarget窗口拉伸抗模糊\hwndRenderTarget窗口拉伸抗模糊.cpp(69,83): warning C4244: “参数”: 从“LONG”转换到“FLOAT”，可能丢失数据
+  D2D-HwndRenderTarget窗口拉伸抗模糊.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Debug\D2D-HwndRenderTarget窗口拉伸抗模糊.exe

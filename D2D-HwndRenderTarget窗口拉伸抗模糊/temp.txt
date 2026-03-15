@@ -1,0 +1,5 @@
+
+	
+//			_hwndRenderTarget->BeginDraw();
+//		_hwndRenderTarget->DrawBitmap(_d2dBitmapTest, { 0,0,400,400 }, 1, D2D1_BITMAP_INTERPOLATION_MODE_NEAREST_NEIGHBOR);
+//		_hwndRenderTarget->EndDraw();

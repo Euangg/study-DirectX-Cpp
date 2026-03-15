@@ -1,0 +1,5 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: 中间目录(Debug\)包含从另一个项目(D2D-内置效果-14.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  effect14.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D2D-内置效果-14\effect14.cpp(53,22): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\Users\you\source\repos\DirectXChengZhang\D2D-内置效果-14\effect14.cpp(54,21): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+  D2D-内置效果-14.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Debug\D2D-内置效果-14浮雕、剪裁.exe

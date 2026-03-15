@@ -1,0 +1,4 @@
+﻿  DeviceContext拉伸抗模糊.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D2D-11DeviceContext拉伸抗模糊\DeviceContext拉伸抗模糊.cpp(88,92): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\you\source\repos\DirectXChengZhang\D2D-11DeviceContext拉伸抗模糊\DeviceContext拉伸抗模糊.cpp(88,80): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+  D2D-11DeviceContext拉伸抗模糊.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Debug\D2D-11DeviceContext拉伸抗模糊.exe

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="StarField.cpp">
+      <Filter>StarField</Filter>
+    </ClCompile>
+    <ClCompile Include="Sun.cpp">
+      <Filter>Sun</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="StarField">
+      <UniqueIdentifier>{5cf89d34-b4c2-47dc-8599-72958b633cc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sun">
+      <UniqueIdentifier>{2c2c51bf-52ef-4533-8271-8881d2fae0f7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="StarField.h">
+      <Filter>StarField</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Sun.h">
+      <Filter>Sun</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

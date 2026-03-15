@@ -1,0 +1,4 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: 中间目录(Debug\)包含从另一个项目(Shader.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  d2d内置效果.cpp
+d2d内置效果.obj : error LNK2019: 无法解析的外部符号 _CreateDXGIFactory1@8，函数 "void __cdecl DirectXInit(void)" (?DirectXInit@@YAXXZ) 中引用了该符号
+C:\Users\you\source\repos\DirectXChengZhang\Debug\D2D-11内置效果.exe : fatal error LNK1120: 1 个无法解析的外部命令

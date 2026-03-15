@@ -1,0 +1,3 @@
+﻿  渲染透明纹理.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D3D11-06.渲染透明纹理\渲染透明纹理.cpp(35,20): warning C4244: “=”: 从“std::streamoff”转换到“DWORD”，可能丢失数据
+  D3D11-06.渲染透明纹理.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Debug\D3D11-06.渲染透明纹理.exe

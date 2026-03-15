@@ -1,0 +1,13 @@
+﻿  旋转变换.cpp
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(147,15): warning C4305: “-=”: 从“double”到“float”截断
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(148,44): warning C4305: “+=”: 从“double”到“float”截断
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(149,47): warning C4305: “-=”: 从“double”到“FLOAT”截断
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(150,47): warning C4305: “+=”: 从“double”到“FLOAT”截断
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(151,47): warning C4305: “-=”: 从“double”到“FLOAT”截断
+C:\Users\you\source\repos\CppChengZhang\Windows-D2D-05旋转变换\旋转变换.cpp(152,47): warning C4305: “+=”: 从“double”到“FLOAT”截断
+  正在生成代码
+  2 of 35 functions ( 5.7%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  Windows-D2D-05旋转变换.vcxproj -> C:\Users\you\source\repos\CppChengZhang\Release\Windows-D2D-05旋转变换.exe

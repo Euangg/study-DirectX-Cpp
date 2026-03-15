@@ -1,0 +1,8 @@
+﻿  d2dDevice.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D2D-Device\d2dDevice.cpp(62,16): warning C4101: “_dxgiAdapter”: 未引用的局部变量
+  正在生成代码
+  2 of 15 functions (13.3%) were compiled, the rest were copied from previous compilation.
+    1 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  D2D-Device.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Release\D2D-10Device.exe

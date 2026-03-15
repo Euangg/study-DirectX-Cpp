@@ -1,0 +1,5 @@
+﻿  索引缓存.cpp
+C:\Users\you\source\repos\X3DGame\索引缓存-多边形绘制\索引缓存.cpp(163,52): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+C:\Users\you\source\repos\X3DGame\索引缓存-多边形绘制\索引缓存.cpp(164,53): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+C:\Users\you\source\repos\X3DGame\索引缓存-多边形绘制\索引缓存.cpp(54): warning C4715: “WinMain”: 不是所有的控件路径都返回值
+  索引缓存-多边形绘制.vcxproj -> C:\Users\you\source\repos\X3DGame\Debug\索引缓存-多边形绘制.exe

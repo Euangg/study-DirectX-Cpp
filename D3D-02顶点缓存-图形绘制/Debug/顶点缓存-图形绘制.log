@@ -1,0 +1,4 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: 中间目录(Debug\)包含从另一个项目(顶点缓存-图形绘制.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  顶点缓存.cpp
+C:\Users\you\source\repos\X3DGame\顶点缓存-图形绘制\顶点缓存.cpp(54): warning C4715: “WinMain”: 不是所有的控件路径都返回值
+  顶点缓存-图形绘制.vcxproj -> C:\Users\you\source\repos\X3DGame\Debug\顶点缓存-三角形绘制.exe

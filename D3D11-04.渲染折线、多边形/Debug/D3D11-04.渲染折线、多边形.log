@@ -1,0 +1,4 @@
+﻿  d3d11渲染折线.cpp
+C:\Users\you\source\repos\DirectXChengZhang\D3D11-04.渲染折线、多边形\d3d11渲染折线.cpp(69,14): warning C4244: “初始化”: 从“std::streamoff”转换到“DWORD”，可能丢失数据
+C:\Users\you\source\repos\DirectXChengZhang\D3D11-04.渲染折线、多边形\d3d11渲染折线.cpp(92,14): warning C4244: “初始化”: 从“std::streamoff”转换到“DWORD”，可能丢失数据
+  D3D11-04.渲染折线、多边形.vcxproj -> C:\Users\you\source\repos\DirectXChengZhang\Debug\D3D11-04.渲染折线、多边形.exe
